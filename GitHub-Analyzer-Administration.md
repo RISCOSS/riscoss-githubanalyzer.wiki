@@ -18,3 +18,4 @@
 7. After selecting the file, click on the button which says **UPLOAD AND SELECT**
 8. You will return to the *Upload Model* interface, click **Save and View**
 9. Confirm that the model has been changed by examining the link just below **Risk model data** it should be the same as the filename which you uploaded.
+10. After changing the model, you will need to return to the main page and click **RE-EVALUATE ALL PROJECTS** in order for the new model to be taken into account.
