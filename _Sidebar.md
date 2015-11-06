@@ -23,6 +23,7 @@
 [[How to contribute]]<br>
 [[How to build RISCOSS platform]]<br>
 [[How to deploy RISCOSS platform]]<br>
+[[GitHub Analyzer Administration]]<br>
 
 ###Others
 [Risk Data Collectors](https://github.com/RISCOSS/riscoss-data-collector/wiki)<br>
