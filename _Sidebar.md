@@ -1,11 +1,10 @@
-[[Exploring RISCOSS GithubAnalizer]]<br>
 [[RISCOSS Governance]]<br>
 [[Get Involved]]<br>
 
 [[Frequently Asked Questions|FAQ]]<br>
 
 ###Get Started
-[[RISCOSS Platform]]<br>
+[[Exploring RISCOSS GithubAnalizer]]<br>
 [[Exploring RISCOSS platform]]<br>
 
 ###Users
