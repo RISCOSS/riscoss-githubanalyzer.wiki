@@ -9,11 +9,6 @@
 ###Users
 [[How to read analysis results]]<br>
 [[How to manage domains]]<br>
-[[How to manage assets]]<br>
-[[How to manage risk configurations]]<br>
-[[How to manage risk sessions]]<br>
-
-[[How to use LimeSurvey questionnaires]]<br>
 
 ###Developers
 [[RISCOSS Architecture]]<br>
