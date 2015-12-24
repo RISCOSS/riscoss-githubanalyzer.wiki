@@ -5,7 +5,6 @@
 
 ###Get Started
 [[Exploring RISCOSS GithubAnalizer]]<br>
-[[Exploring RISCOSS platform]]<br>
 
 ###Users
 [[How to read analysis results]]<br>
